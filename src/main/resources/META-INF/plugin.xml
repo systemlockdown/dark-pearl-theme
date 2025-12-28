@@ -1,7 +1,7 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.systemlockdown.darkpearltheme</id>
-    <name>dark-pearl-theme</name>
+    <name>Dark-Pearl-Theme</name>
     <vendor>systemlockdown</vendor>
 
     <depends>com.intellij.modules.platform</depends>
@@ -9,7 +9,6 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.systemlockdown.darkpearltheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.systemlockdown.darkpearltheme.startup.MyProjectActivity" />
+        <themeProvider id="com.github.systemlockdown.darkpearltheme" path="/themes/darkpearl.theme.json"/>
     </extensions>
 </idea-plugin>

@@ -1,0 +1,25 @@
+{
+  "author": "systemlockdown",
+  "background": {},
+  "colors": {
+    "pearl": "#934790",
+    "lightPearl": "#AE75DA",
+    "darkPearl": "#6A0066",
+    "lightDark": "#37353E",
+    "dark": "#222831",
+    "blueDark": "#09122C",
+    "lightGold": "#fffac6",
+    "darkSlate": "#050E3C",
+    "slate": "#002455",
+    "darkRed": "#DC0000",
+    "red": "#FF3838"
+  },
+  "dark": true,
+  "editorScheme": "",
+  "emptyFrameBackground": {},
+  "iconColorsOnSelection": {},
+  "icons": {},
+  "name": "dark-pearl",
+  "parentTheme": null,
+  "ui": {}
+}
